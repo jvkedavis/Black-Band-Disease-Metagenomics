@@ -56,6 +56,14 @@ A C4 photosynthetic carbon assimilation pathway was also selected. However, thes
 
 Further comparisons between genome bins are needed to assess how these potential metabolic functions are distributed across the black band disease-associated microbial community.
 
+#### Question 4.1 — Photosynthesis light reactions (`PWY-101`)
+
+Four of the 14 bins had at least one matching gene family. MinPath retained the pathway in `metabat.26` and `metabat.3`. Only `metabat.26` (*Roseofilum*, order Cyanobacteriales) had all four families. The other retained bin, `metabat.3` (Lachnospirales), had one of four families, so its prediction has much weaker support. The other two hits, `contig_328` (Cytophagales) and `metabat.28` (Desulfobacterales), also had one of four families each, and MinPath did not retain the pathway in either bin.
+
+#### Question 4.2 — Tetrathionate reduction (`PWY-5360`)
+
+Two bins had a matching gene family, and MinPath retained the pathway in zero bins. Both hits belong to Campylobacterales, in different families: `metabat.40` is Arcobacteraceae and `metabat.62` is Sulfurospirillaceae. Each had one of three expected gene families and `minpath = 0`, so the evidence for the complete pathway is weak in both bins.
+
 ### Comparison Between Genome Bins
 
 I compared the MinPath predictions for `metabat.5` and
